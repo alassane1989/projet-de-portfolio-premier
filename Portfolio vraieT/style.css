@@ -1,0 +1,272 @@
+/* selecteurs de types*/
+#header-background-id{
+    background-color: rgba(214, 16, 214, 0.692);
+    border-radius: 50%;
+    z-index: 1;
+    content: "";
+    position: absolute;
+    transform: translateX(50%);
+    width: 50px;
+    height: 50px;
+    top: -30px;
+    left: 10%;
+
+
+}
+body{
+
+    width: 100%;
+    margin: 0;
+    background-color: #E6DAF1;
+    padding: 0;
+    
+}
+body p{
+    /*text-align:center;*/
+}
+nav{
+    display: flex;
+    justify-content: center;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    margin: 1em;
+}
+nav a{
+    text-decoration: none;
+    color: black;
+    transition: color 2s;
+}
+nav a:hover{
+    color:cadetblue;
+}
+nav a:active{
+    color: aqua;
+}
+nav a:visited{
+    color:black;
+
+}
+nav a button{
+    color: white;
+    background-color: black;
+    border: 1px solid black;
+    transition: color 2s;
+}
+nav a button:hover{
+    color:cadetblue;
+    background-color: aqua;
+}
+nav a button:active{
+    color:aqua;
+    background-color:red;
+}
+
+.h2-class{
+    text-align: center;
+}
+body, html{
+    overflow-x: hidden;
+
+}
+footer{
+    background-color: black;
+    color: white;
+    text-align: center;
+}
+
+/* selecteurs de classe */
+.accueilImg-class{
+    display: flex;
+    justify-content: baseline;
+    gap: 10%;
+    margin:1rem;
+}
+#accueil-item1-id{
+    color: indigo;
+}
+
+#h1-id{
+     color:indigo;
+}
+#accueil-cv-id{
+    color: white;
+    background-color: black;
+    border: 1px solid black;
+    width: 100px;
+    height: 30px;   
+    transition: color 2s;
+    transition: background-color 2s;
+}
+#accueil-cv-id:hover{
+    color:blue;
+    background-color: wheat;
+}
+#accueil-portfolio-id{
+    color: black;
+    background-color: white;
+    border: 1px solid black;
+    width: 100px;
+    height: 30px;
+    transition: background-color 2s;
+}
+#accueil-portfolio-id:hover{
+    color:blue;
+    background-color: wheat;
+}
+.experience-id{
+    display: flex;
+    justify-content: space-around;
+    justify-items: center;
+    margin-bottom: -1%;  
+}
+.p-class{
+    text-align: center;
+}
+
+.apropos{
+    text-align: center ;
+    background-color: black;
+
+}
+.apropos-class{
+    background-color: black;
+    color: white;
+}
+
+/*.service-class p  {
+   margin-left: 20%;   
+}*/
+.service-design {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    justify-items: center;
+    justify-content: center;
+    gap: 10px;
+} 
+.service-class{
+    background-color:white;
+    justify-items: center;
+    justify-content: center;
+    box-sizing: border-box; 
+}
+.realisation1-class{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap:20px;
+    padding: 10px;
+    justify-content: center;
+    justify-items: center;
+
+}
+.contactInfo-class{
+    display:flex;
+   margin: 1rem;
+   margin-left: 5px;
+  
+}
+.contactImg-class{
+    margin: 4em;
+    text-indent: 0;
+    margin-left: 10px;
+}
+.logoImg{
+    width: 20px;
+    padding: 5px;
+    box-sizing: border-box;
+ 
+}
+
+.footer-lien-class{
+    display: flex;
+    justify-content: space-around;
+    text-decoration: none;
+   
+}
+.footer-lien-class a{
+  color: white;
+  text-decoration: none;
+}
+.competence-class{
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    gap: 20px;
+    justify-content: center;
+    justify-items: center;
+     width: 100%;
+     box-sizing: border-box;
+}
+.competence-section{
+    background-color: white;
+    margin: 0;
+    width: 100%;
+}
+
+.contact-ensemble-class{
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    gap: 10px;
+    justify-content: center;
+    justify-items: center;
+     width: 100%;
+    box-sizing: border-box;
+}
+.formulaire-class input, 
+.formulaire-class textarea {
+  width: 150%;
+  height: 50px;
+  padding: 8px;
+  margin-bottom: 15px;
+  box-sizing: border-box;
+  font-size: 1rem;
+  border: 0px solid #ccc;
+  border-radius: 4px;
+  display: block;
+  margin-top: 2rem;
+}
+
+.ideesImg-class{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    justify-items: center;
+    justify-items: center;
+    background-color: white;
+}
+.idees-class{
+    text-align: center;
+}
+.footerRond-class{
+    background-color: red;
+    border-radius: 50%;
+    z-index: 1;
+    content: "";
+    position: absolute;
+    transform: translateX(50%);
+    width: 50px;
+    height: 50px;
+    top: 2840px;
+    left: 3%;
+
+}
+
+@media (max-width: 480px) {
+  nav {
+    flex-direction: column;
+    gap: 1rem;
+  }
+  
+  .service-design {
+    grid-template-columns: 1fr;
+  }
+  
+  .competence-class {
+    grid-template-columns: 1fr;
+  }
+  
+  .formulaire-class input, 
+  .formulaire-class textarea {
+    width: 100%;
+  }
+}
+
